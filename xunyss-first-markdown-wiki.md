@@ -1,7 +1,7 @@
 Welcome to the ssing wiki!
 
 servlet-mapping "/*", "/"
-http://lng1982.tistory.com/97
+>http://lng1982.tistory.com/97
 
 ```java
 import java.util;
